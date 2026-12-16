@@ -1,16 +1,21 @@
-import { useState } from "react"
-// import { Greeting } from "./Greeting"
-// import { Welcome } from "./Welcome"
-import { UserCard } from "./userCard"
+import { useEffect, useState } from "react";
+import './App.css';
 
 export default function App(){
-  const [title] = useState<string>("React + TypeScript")
+  const [count, setCount] = useState(0);
+  const [message, setMessage] = useState<string>('');
+  useEffect(() => {
+    if( count > 0){
+      setMessage(`You clicked ${count} times`);
+    } else {
+      setMessage('Start clicking...');
+    }
+  }, [count]);
   return(
-    <main style={{fontFamily: "system-ui, sans-serif", padding: 24}}>
-      <h1>{title}</h1>
-      {/* <Greeting name="Alex" />
-      <Welcome name="Sam" /> */}
-      <UserCard name = "Ali" />
-    </main>
+    <div>
+      <h1>Count: {count}</h1>
+      <button onClick={() => setCount(count + 1)}>Incremennt</button>
+      <h1>{message}</h1>
+    </div>
   )
 }
