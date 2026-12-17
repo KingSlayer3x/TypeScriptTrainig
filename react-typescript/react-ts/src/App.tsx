@@ -1,20 +1,19 @@
-import React from "react";
-import UseRefDemo from "./components/useRef";
-import UseContextDemo from "./components/UseContextDemo";
+import useToggle from "./hooks/useToggle";
+import './App.css';
 
-const App: React.FC = () => {
-  return (
-    <div>
-      <h1>React Hooks with TypeScript (vite)</h1>
-      <hr />
-      <UseRefDemo />
-      <hr />
-      <UseContextDemo />
-    </div>
+export default function App(){
+  const [isVisible, toggleVisibility] = useToggle(false);
+  return(
+    <>
+      <div style={{padding: '20px'}}>
+        <button onClick={toggleVisibility}>
+          {isVisible ? 'Hide' : 'Show'} Message
+        </button>
+        {isVisible && <p>This is a toggled message</p>}
+      </div>
+    </>
   )
-}
-
-export default App;
+};
 
 
 
