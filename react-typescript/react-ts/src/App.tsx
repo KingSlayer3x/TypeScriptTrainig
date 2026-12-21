@@ -1,19 +1,63 @@
-import React from "react";
-import ClickCounter from "./components/ClickCounter";
-import './App.css'
-import UserForm from "./components/UserForm";
+import { Button, DatePicker } from "antd";
+import 'antd/dist/reset.css';
+import './App.css';
 
-const App: React.FC = () => {
+const App = () => {
   return (
-    <div>
-      <h1>React Event-Driven Logic with TypeScript</h1>
-      <ClickCounter />
-      <h1>Form Handling...</h1>
-      <UserForm />
+    <div style={{ padding: '2rem'}}>
+      <Button type="primary" style={{ marginRight: '1rem'}}>
+        date Button
+      </Button>
+      <DatePicker />
     </div>
   );
 };
+
 export default App;
+
+
+
+// import React from "react";
+// import StyledButtonDemo from "./components/StyledButton";
+// import './App.css'
+// import EmotionCard from "./components/EmotionCard";
+
+// const App: React.FC = () => {
+//   return (
+//     <div style={{ padding: '20px'}}>
+//       <h1>Emotion / Styled Components</h1>
+//       <StyledButtonDemo />
+//       <div style={{ marginTop: '20px'}}>
+//         <EmotionCard title="Card Title" description="This is a description of the card." />
+//       </div>
+//     </div>
+//   );
+// };
+
+
+// export default App;
+
+
+
+
+// import React from "react";
+// // import ClickCounter from "./components/ClickCounter";
+// import './App.css'
+// // import UserForm from "./components/UserForm";
+// import MuiForm from "./components/MuiForm";
+
+// const App: React.FC = () => {
+//   return (
+//     <div>
+//       {/* <h1>React Event-Driven Logic with TypeScript</h1>
+//       <ClickCounter />
+//       <h1>Form Handling...</h1>
+//       <UserForm /> */}
+//       <MuiForm />
+//     </div>
+//   );
+// };
+// export default App;
 
 
 
